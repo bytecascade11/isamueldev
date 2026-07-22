@@ -1,10 +1,9 @@
 export const SITE = {
-  name: "iSamuelDev",
-  tagline: "A fast, minimal tech blog built with Astro.",
-  url: "https://isamueldev.vercel.app",
-  description: "A fast, minimal tech blog built with Astro and Tailwind CSS.",
-  author: "iSamuel",
-  email: "revibyte20@gmail.com",
+  name: "Homoplay",
+  url: "https://homoplay.vercel.app/",
+  description: "Your ultimate destination for gaming news, reviews, guides, and the latest releases.",
+  author: "Mr Omotola",
+  email: "blessingomotola57@gmail.com",
 
   nav: [
     { label: "Home", href: "/" },
@@ -14,8 +13,8 @@ export const SITE = {
   ],
 
   socials: {
-    twitter: "https://x.com/ByteCascade1",
-    github: "https://github.com/bytecascade11/",
+    facebook : "https://www.facebook.com/share/19MeaXQUHF/",
+    github: "https://github.com/blessingomotola57-ai/",
     whatsapp: "",
     instagram: "",
   },
