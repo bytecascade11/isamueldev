@@ -1,14 +1,15 @@
 ---
 author: iSamuel
-date: 2026-11-26T22:11:00Z
+date: 2026-11-26T22:13:00Z
 title: "How to Add Search Functionality to an Astro Website"
 slug: add-search-functionality-to-astro-website
+description: "Add fast, free, serverless search to your Astro website with Pagefind. Setup from a phone or a computer, indexing rules, a real post-layout example, and common fixes."
 tags:
   - astro
   - search
   - pagefind
 cover: "/assets/posts/astro-search-header.jpg"
-alt: "Add fast, free, serverless search to your Astro website with Pagefind. Setup from a phone or a computer, indexing rules, a real post-layout example, and common fixes."
+alt: "Astro search tutorial header showing a search box with blog post results"
 ---
 
 ## Table of Contents 
