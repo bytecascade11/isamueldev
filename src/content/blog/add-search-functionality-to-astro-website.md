@@ -12,8 +12,6 @@ cover: "/assets/posts/astro-search-header.jpg"
 alt: "Astro search tutorial header showing a search box with blog post results"
 ---
 
-## Table of Contents 
-
 ## Overview 
 
 A blog with fifty posts is easy to browse. A blog with three hundred is a maze. Readers who can't find what they came for don't scroll through your archive; they leave. Search is the cheapest fix for that, and on Astro you can add it without a server, a database, or a monthly bill.
