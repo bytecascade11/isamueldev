@@ -5,7 +5,8 @@ cover: "/assets/posts/best-offline-android-games-2026-cover.jpg"
 alt: “Android phone with airplane mode on, running an offline game”
 date: 2026-11-27T14:08:00Z
 tags: ["android", "games"]
-slug: slug: "best-offline-android-games-2026"
+author: Blessing 
+slug: "best-offline-android-games-2026"
 ---
 
 ## Best Offline Android Games in 2026: 10 Picks That Work Without Wi-Fi
