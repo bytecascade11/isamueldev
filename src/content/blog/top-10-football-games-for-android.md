@@ -1,12 +1,11 @@
 ---
 title: "Top 10 Football Games for Android in 2026 (Best Offline & Online Picks)"
 description: "Discover 10 of the best Android football games in 2026, including realistic soccer simulations, offline games, arcade challenges and football manager games."
-cover: "/assets/posts/blog/top-football-games-android-cover.jpg"
+cover: "/assets/posts/top-football-games-android-cover.jpg"
 alt: "Homoplay cover: Android phone showing a football match in landscape mode"
-date: "2026-11-28T12:07:00Z"
+date: 2026-11-28T12:07:00Z
 tags: ["android", "games", "football"]
 author: Mr Omotola
-slug: top-10-football-games-for-android
 ---
 
 ## Preface
