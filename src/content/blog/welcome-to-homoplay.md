@@ -37,3 +37,9 @@ Thank you for visiting Homoplay. This is only the beginning, and we are excited 
 Stay tuned for more gaming content, updates, and exciting discoveries.
 
 **Welcome to Homoplay — Play. Explore. Level Up.**
+
+## New Posts
+
+[Best Offline Android Games 2026](https://homoplay.vercel.app/blog/best-offline-android-games-2026/)
+[Top 10 Football Games for Android](https://homoplay.vercel.app/blog/top-10-football-games-for-android/)
+[Best Open World Games for Mobile](https://homoplay.vercel.app/blog/best-open-world-games-for-mobile/)
