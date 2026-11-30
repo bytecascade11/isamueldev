@@ -4,6 +4,7 @@ slug: "best-open-world-games-for-mobile"
 description: "Ten open-world games worth installing on Android and iOS in 2026, from action RPGs to GTA-style classics and creative sandboxes, with device notes, a comparison table and FAQ."
 cover: "/assets/posts/best-open-world-games-mobile-cover.jpg"
 alt: "Homoplay cover: smartphone showing a vast open-world landscape at sunset"
+author: Mr Omotola
 date: 2026-11-29T10:28:00Z
 tags: ["games", "android", "ios"]
 ---
