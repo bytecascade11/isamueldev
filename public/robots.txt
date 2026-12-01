@@ -1,6 +1,6 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://isamueldev.vercel.app/sitemap.xml
-Sitemap: https://isamueldev.vercel.app/sitemap-images.xml
-Sitemap: https://isamueldev.vercel.app/sitemap-index.xml
+Sitemap: https://isamueldev.blog/sitemap.xml
+Sitemap: https://isamueldev.blog/sitemap-images.xml
+Sitemap: https://isamueldev.blog/sitemap-index.xml
