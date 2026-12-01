@@ -3,9 +3,9 @@ title: "Top 10 Best Centre Forwards in eFootball 2026 (Ranked)"
 description: "Discover the 10 best CFs in eFootball 2026, from Rummenigge to Mbappé. Compare striker playstyles, stats, formations and free-to-play options."
 date: "2026-12-01T15:53:00Z”
 author: Mr Omotola
-cover: "/images/blog/best-centre-forwards-efootball-2026-cover.jpg"
+cover: "/assets/posts/best-centre-forwards-efootball-2026-cover.jpg"
 alt: "Top centre forwards in eFootball 2026"
-tags: ["eFootball", "games"]
+tags: ["efootball", "games"]
 ---
 
 ## Preface
