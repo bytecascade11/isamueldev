@@ -2,7 +2,7 @@ import { defineConfig } from "astro/config";
 import tailwind from "@astrojs/tailwind";
 
 export default defineConfig({
-  site: "https://homoplay.vercel.app/",
+  site: "https://homoplay.blog/",
   integrations: [
     tailwind(),
   ],
