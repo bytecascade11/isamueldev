@@ -13,7 +13,7 @@ Ask ten eFootball players who the best striker is and you will get eleven answer
 
 This list is built around one question: who is the best CF in eFootball 2026 when you judge by goals per chance, not by the number printed on the card? Raw overall rating matters less than you would think. A 99-rated player who feels heavy on the ball can be less effective than a 97-rated player who turns quickly and finishes with his first touch.
 
-![eFootball 2026 centre forward finishing a chance in the penalty area](/images/blog/efootball-2026-striker-finish.jpg)
+![eFootball 2026 centre forward finishing a chance in the penalty area](/assets/posts/efootball-2026-striker-finish.jpg)
 
 ## How we ranked them
 
@@ -67,7 +67,7 @@ Eto'o is the pick for players who love direct football, and his Epic card carrie
 
 Smooth is the word. Van Basten rewards patient players who build attacks slowly and want a striker who can finish crosses cleanly, including awkward volleys. He is less forgiving if you rush him, so give him time on the ball.
 
-![Card comparison of Rummenigge, Mbappé and Haaland in eFootball 2026](/images/blog/efootball-2026-cf-card-comparison.jpg)
+![Card comparison of Rummenigge, Mbappé and Haaland in eFootball 2026](/assets/posts/efootball-2026-cf-card-comparison.jpg)
 
 ### 5. Erling Haaland
 
@@ -121,7 +121,7 @@ If none is on offer, look for a Goal Poacher with strong acceleration and spend 
 - Spend boosters on Acceleration or Finishing first, depending on the card.
 - Test a card in a few matches before committing. Feel matters more than numbers.
 
-![eFootball 2026 formation and tactics screen for a two-striker setup](/images/blog/efootball-2026-formation-tactics.jpg)
+![eFootball 2026 formation and tactics screen for a two-striker setup](/assets/posts/efootball-2026-formation-tactics.jpg)
 
 ## Keep reading
 
