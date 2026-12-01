@@ -1,6 +1,6 @@
 export const SITE = {
   name: "Homoplay",
-  url: "https://homoplay.vercel.app/",
+  url: "https://homoplay.blog/",
   description: "Your ultimate destination for gaming news, reviews, guides, and the latest releases.",
   author: "Mr Omotola",
   email: "blessingomotola57@gmail.com",
