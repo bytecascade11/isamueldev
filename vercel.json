@@ -1,5 +1,18 @@
 {
   "trailingSlash": true,
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "homoplay.vercel.app/"
+        }
+      ],
+      "destination": "https://homoplay.blog/$1",
+      "permanent": true
+    }
+  ],
   "headers": [
     {
       "source": "/sw.js",
