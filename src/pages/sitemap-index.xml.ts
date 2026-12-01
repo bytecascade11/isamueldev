@@ -1,7 +1,7 @@
 import type { APIRoute } from "astro";
 export const prerender = true;
 export const GET: APIRoute = async () => {
-  const siteUrl = "https://isamueldev.vercel.app";
+  const siteUrl = "https://isamueldev.blog";
 
   const xml = `<?xml version="1.0" encoding="UTF-8"?>
 <sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
