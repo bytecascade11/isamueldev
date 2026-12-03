@@ -82,7 +82,7 @@ Drogba is the strongest of the physical options after Haaland. He works best as 
 
 Zlatan did not appear in the Revibyte tier list, so his place here is our own editorial call, based on the card figures we could verify and on the hold-up role he fills. The Epic Bullet Header version we checked has 97 Offensive Awareness, 97 Finishing and 92 Physical Contact, though only 89 Speed. That profile makes him a hold-up striker rather than a runner. Use him when you want an attacker who protects the ball and brings others into play.
 
-![Comparison of striker cards in eFootball 2026](/assets/assets/efootball-2026-striker-card-comparison.jpg)
+![Comparison of striker cards in eFootball 2026](/assets/posts/efootball-2026-striker-card-comparison.jpg)
 
 ## Card figures we could verify
 
