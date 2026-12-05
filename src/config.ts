@@ -21,7 +21,7 @@ export const SITE = {
 
   ogImage: "/og-default.jpg",
   googleVerification: "",
-
+  googleAnalyticsId: "G-X06G33EBZH",
   postsPerPage: 6,
   showReadingTime: true,
   showTableOfContents: true,
