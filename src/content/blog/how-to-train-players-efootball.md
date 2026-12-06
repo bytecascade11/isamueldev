@@ -1,20 +1,21 @@
 ---
 title: "How to Train Players in eFootball: Best Progression Builds"
 description: "Learn how eFootball Player Progression works, how to allocate progression points, and the best training priorities for strikers, midfielders, defenders and goalkeepers."
-pubDate: "2026-12-06"
+date: 2026-12-06T09:16:00Z
 slug: "how-to-train-players-efootball"
 author: "Mr Omotola"
-tags: ["efootball", "player progression", "player training", "efootball guides"]
-category: "eFootball Guides"
-coverimage: "https://www.homoplay.blog/assets/posts/how-to-train-players-efootball-cover.jpg"
+tags: ["efootball", "games"]
+cover: "/assets/posts/how-to-train-players-efootball-cover.jpg"
 alt: "Player Progression screen in eFootball showing stat allocation for a striker"
 ---
+
+## Preface 
 
 Leveling up a player in eFootball does nothing on its own. Your player's stats stay frozen until you spend the progression points earned from each level-up—a detail that trips up plenty of managers wondering why a new signing feels unchanged after a week of matches.
 
 Fortunately, spending those points is completely reversible. Here is how Player Progression works and how to build every position without wasting a single point.
 
-![eFootball Player Progression menu showing available progression points](https://www.homoplay.blog/assets/posts/efootball-progression-menu.jpg)
+![eFootball Player Progression menu showing available progression points](/assets/posts/efootball-progression-menu.jpg)
 
 > **Season note:** Konami's v6.0.0 update launched in August 2026, kicking off the 2026/27 season (widely referred to as eFootball 2027). Player Progression mechanics remain the same, though individual card caps and stat distributions shift between updates—always check your specific card before allocating.
 
@@ -57,7 +58,7 @@ Use the table below to prioritize where your first points go rather than chasing
 | Defensive full-back | Defending, Lower Body Strength | Dexterity | Shooting, Dribbling |
 | Goalkeeper | GK Awareness, GK Reflexes, GK Reach | GK Catching, GK Parrying | Outfield attributes |
 
-![eFootball striker development screen showing shooting and dexterity attributes](https://www.homoplay.blog/assets/posts/efootball-striker-progression.jpg)
+![eFootball striker development screen showing shooting and dexterity attributes](/assets/posts/efootball-striker-progression.jpg)
 
 ## Builds that work
 
@@ -85,7 +86,7 @@ Lead with **Defending** and **Aerial Strength**. If your centre back gets beaten
 
 Goalkeepers rely on five dedicated attributes: **GK Awareness, GK Catching, GK Parrying, GK Reflexes, and GK Reach**. Never spread points blindly across all five. Compare the keeper's five attributes, then watch how he performs in matches. If he regularly struggles with close-range shots, positioning or aerial situations, consider whether the relevant goalkeeper attributes need more investment, and test the change before settling on a final build. The table is a starting point, not a universal build. Outfield stats do little for a keeper.
 
-![eFootball goalkeeper progression screen showing GK Awareness, Reflexes, and Reach](https://www.homoplay.blog/assets/posts/efootball-goalkeeper-progression.jpg)
+![eFootball goalkeeper progression screen showing GK Awareness, Reflexes, and Reach](/assets/posts/efootball-goalkeeper-progression.jpg)
 
 ## Five mistakes that waste points
 
