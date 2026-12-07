@@ -11,11 +11,23 @@ const { slug } = Astro.props;
   data-slug={slug}
   data-supabase-url={import.meta.env.PUBLIC_SUPABASE_URL}
   data-supabase-key={import.meta.env.PUBLIC_SUPABASE_ANON_KEY}
-  style="margin-top: 3rem; padding-top: 2rem; border-top: 1px solid rgba(128, 128, 128, 0.3);"
+  class="pt-8 mt-8 border-t border-gray-200 dark:border-gray-800"
 >
-  <h2>Comments</h2>
+  <div class="flex items-center justify-between mb-6">
+    <h2 class="text-sm font-semibold uppercase tracking-widest text-accent-500">
+      Comments
+    </h2>
+    <span
+      id="comments-count"
+      class="text-xs text-gray-500 dark:text-gray-400"
+    ></span>
+  </div>
 
-  <form id="comment-form" style="display: grid; gap: 0.75rem; margin: 1.25rem 0 2rem;">
+  <!-- Comment Form -->
+  <form
+    id="comment-form"
+    class="p-5 mb-8 rounded-xl border border-gray-200 dark:border-gray-800 bg-gray-50 dark:bg-gray-900 space-y-4"
+  >
     <!-- Honeypot field to catch basic spam bots -->
     <input
       type="text"
@@ -23,39 +35,67 @@ const { slug } = Astro.props;
       tabindex="-1"
       autocomplete="off"
       aria-hidden="true"
-      style="position: absolute; left: -9999px;"
+      class="hidden"
     />
 
-    <label>
-      <span>Name</span>
+    <div>
+      <label
+        for="author_name"
+        class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1.5"
+      >
+        Name
+      </label>
       <input
+        id="author_name"
         type="text"
         name="author_name"
         required
         maxlength="80"
-        style="display: block; width: 100%; padding: 0.5rem; margin-top: 0.25rem;"
+        placeholder="Your name"
+        class="w-full px-3.5 py-2 text-sm rounded-lg border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-950 text-gray-900 dark:text-gray-100 placeholder-gray-400 focus:outline-none focus:border-accent-500 transition-colors"
       />
-    </label>
+    </div>
 
-    <label>
-      <span>Comment</span>
+    <div>
+      <label
+        for="content"
+        class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1.5"
+      >
+        Comment
+      </label>
       <textarea
+        id="content"
         name="content"
         rows="4"
         required
         maxlength="2000"
-        style="display: block; width: 100%; padding: 0.5rem; margin-top: 0.25rem;"
+        placeholder="Share your thoughts..."
+        class="w-full px-3.5 py-2 text-sm rounded-lg border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-950 text-gray-900 dark:text-gray-100 placeholder-gray-400 focus:outline-none focus:border-accent-500 transition-colors"
       ></textarea>
-    </label>
+    </div>
 
-    <button type="submit" style="width: fit-content; padding: 0.5rem 1.25rem; cursor: pointer;">
-      Post Comment
-    </button>
-    <p id="comment-status" role="status" aria-live="polite"></p>
+    <div class="flex items-center justify-between gap-4">
+      <button
+        type="submit"
+        class="px-4 py-2 text-sm font-medium rounded-lg bg-accent-500 hover:bg-accent-600 text-white transition-colors disabled:opacity-50 disabled:cursor-not-allowed cursor-pointer"
+      >
+        Post Comment
+      </button>
+
+      <p
+        id="comment-status"
+        role="status"
+        aria-live="polite"
+        class="text-sm text-gray-500 dark:text-gray-400"
+      ></p>
+    </div>
   </form>
 
-  <ul id="comments-list" style="list-style: none; padding: 0; display: grid; gap: 1rem;">
-    <li>Loading comments...</li>
+  <!-- Comments List -->
+  <ul id="comments-list" class="space-y-4">
+    <li class="text-sm text-gray-500 dark:text-gray-400">
+      Loading comments...
+    </li>
   </ul>
 </section>
 
@@ -66,6 +106,7 @@ const { slug } = Astro.props;
   const form = document.getElementById('comment-form') as HTMLFormElement | null;
   const listEl = document.getElementById('comments-list');
   const statusEl = document.getElementById('comment-status');
+  const countEl = document.getElementById('comments-count');
 
   if (section && form && listEl && statusEl) {
     const slug = section.dataset.slug || window.location.pathname;
@@ -78,28 +119,51 @@ const { slug } = Astro.props;
     ) => {
       listEl.innerHTML = '';
 
+      if (countEl) {
+        countEl.textContent =
+          comments.length === 1 ? '1 comment' : `${comments.length} comments`;
+      }
+
       if (!comments.length) {
         const empty = document.createElement('li');
-        empty.textContent = 'No comments yet. Be the first to comment!';
+        empty.className =
+          'p-5 rounded-xl border border-gray-200 dark:border-gray-800 text-sm text-gray-500 dark:text-gray-400 text-center';
+        empty.textContent = 'No comments yet. Be the first to share your thoughts!';
         listEl.appendChild(empty);
         return;
       }
 
       for (const item of comments) {
         const li = document.createElement('li');
-        li.style.padding = '0.85rem 1rem';
-        li.style.border = '1px solid rgba(128, 128, 128, 0.3)';
-        li.style.borderRadius = '6px';
+        li.className =
+          'p-4 rounded-xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900/50';
 
         const header = document.createElement('div');
-        header.style.fontWeight = '600';
-        header.style.marginBottom = '0.35rem';
-        const dateLabel = new Date(item.created_at).toLocaleDateString();
-        header.textContent = `${item.author_name} · ${dateLabel}`;
+        header.className =
+          'flex items-center gap-2 text-sm mb-2';
+
+        const author = document.createElement('span');
+        author.className = 'font-semibold text-gray-900 dark:text-gray-100';
+        author.textContent = item.author_name;
+
+        const dot = document.createElement('span');
+        dot.className = 'text-gray-300 dark:text-gray-600';
+        dot.textContent = '·';
+
+        const date = document.createElement('time');
+        date.className = 'text-xs text-gray-500 dark:text-gray-400';
+        date.dateTime = item.created_at;
+        date.textContent = new Intl.DateTimeFormat('en-US', {
+          month: 'short',
+          day: 'numeric',
+          year: 'numeric',
+        }).format(new Date(item.created_at));
+
+        header.append(author, dot, date);
 
         const body = document.createElement('p');
-        body.style.margin = '0';
-        body.style.whiteSpace = 'pre-wrap';
+        body.className =
+          'text-sm text-gray-700 dark:text-gray-300 leading-relaxed whitespace-pre-wrap break-words';
         body.textContent = item.content;
 
         li.append(header, body);
@@ -115,7 +179,8 @@ const { slug } = Astro.props;
         .order('created_at', { ascending: true });
 
       if (error) {
-        listEl.innerHTML = '<li>Could not load comments right now.</li>';
+        listEl.innerHTML =
+          '<li class="text-sm text-red-500">Could not load comments right now.</li>';
         return;
       }
 
@@ -137,7 +202,9 @@ const { slug } = Astro.props;
       const content = String(formData.get('content') || '').trim();
       if (!author_name || !content) return;
 
-      const submitBtn = form.querySelector('button[type="submit"]') as HTMLButtonElement | null;
+      const submitBtn = form.querySelector(
+        'button[type="submit"]'
+      ) as HTMLButtonElement | null;
       if (submitBtn) submitBtn.disabled = true;
       statusEl.textContent = 'Posting...';
 
@@ -157,6 +224,10 @@ const { slug } = Astro.props;
       form.reset();
       statusEl.textContent = 'Comment posted!';
       await loadComments();
+
+      setTimeout(() => {
+        statusEl.textContent = '';
+      }, 3000);
     });
 
     loadComments();
