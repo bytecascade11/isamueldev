@@ -4,6 +4,7 @@ import Header from "@components/Header.astro";
 import Footer from "@components/Footer.astro";
 import ShareBar from "@components/ShareBar.astro";
 import BackToTop from "@components/BackToTop.astro";
+import Comments from "@components/Comments.astro";
 import { getCollection } from "astro:content";
 import { SITE } from "@config";
 import ProgressBar from "@components/ProgressBar.astro";
@@ -66,7 +67,7 @@ const tocHeadings = headings.filter(
   description={post.data.description}
   image={post.data.cover}
 >
-<ProgressBar />
+  <ProgressBar />
   <Header slot="header" />
 
   <article class="max-w-2xl mx-auto">
@@ -274,24 +275,24 @@ const tocHeadings = headings.filter(
     )}
 
     <!-- Content -->
-<div class="prose prose-gray dark:prose-invert max-w-none mb-12">
-  <Content />
-</div>
+    <div class="prose prose-gray dark:prose-invert max-w-none mb-12">
+      <Content />
+    </div>
 
-<!-- Wrap tables for scroll -->
-<script is:inline>
-  document.addEventListener('DOMContentLoaded', function() {
-    const tables = document.querySelectorAll('.prose table');
-    tables.forEach(table => {
-      if (!table.parentElement.classList.contains('table-wrapper')) {
-        const wrapper = document.createElement('div');
-        wrapper.className = 'table-wrapper';
-        table.parentNode.insertBefore(wrapper, table);
-        wrapper.appendChild(table);
-      }
-    });
-  });
-</script>
+    <!-- Wrap tables for scroll -->
+    <script is:inline>
+      document.addEventListener('DOMContentLoaded', function() {
+        const tables = document.querySelectorAll('.prose table');
+        tables.forEach(table => {
+          if (!table.parentElement.classList.contains('table-wrapper')) {
+            const wrapper = document.createElement('div');
+            wrapper.className = 'table-wrapper';
+            table.parentNode.insertBefore(wrapper, table);
+            wrapper.appendChild(table);
+          }
+        });
+      });
+    </script>
 
     <!-- Related Posts -->
     {relatedPosts.length > 0 && (
@@ -341,6 +342,9 @@ const tocHeadings = headings.filter(
         </div>
       </aside>
     )}
+
+    <!-- Comments -->
+    <Comments slug={post.slug} />
   </article>
 
   <BackToTop />
