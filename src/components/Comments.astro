@@ -1,0 +1,164 @@
+---
+interface Props {
+  slug: string;
+}
+
+const { slug } = Astro.props;
+---
+
+<section
+  id="comments-section"
+  data-slug={slug}
+  data-supabase-url={import.meta.env.PUBLIC_SUPABASE_URL}
+  data-supabase-key={import.meta.env.PUBLIC_SUPABASE_ANON_KEY}
+  style="margin-top: 3rem; padding-top: 2rem; border-top: 1px solid rgba(128, 128, 128, 0.3);"
+>
+  <h2>Comments</h2>
+
+  <form id="comment-form" style="display: grid; gap: 0.75rem; margin: 1.25rem 0 2rem;">
+    <!-- Honeypot field to catch basic spam bots -->
+    <input
+      type="text"
+      name="website"
+      tabindex="-1"
+      autocomplete="off"
+      aria-hidden="true"
+      style="position: absolute; left: -9999px;"
+    />
+
+    <label>
+      <span>Name</span>
+      <input
+        type="text"
+        name="author_name"
+        required
+        maxlength="80"
+        style="display: block; width: 100%; padding: 0.5rem; margin-top: 0.25rem;"
+      />
+    </label>
+
+    <label>
+      <span>Comment</span>
+      <textarea
+        name="content"
+        rows="4"
+        required
+        maxlength="2000"
+        style="display: block; width: 100%; padding: 0.5rem; margin-top: 0.25rem;"
+      ></textarea>
+    </label>
+
+    <button type="submit" style="width: fit-content; padding: 0.5rem 1.25rem; cursor: pointer;">
+      Post Comment
+    </button>
+    <p id="comment-status" role="status" aria-live="polite"></p>
+  </form>
+
+  <ul id="comments-list" style="list-style: none; padding: 0; display: grid; gap: 1rem;">
+    <li>Loading comments...</li>
+  </ul>
+</section>
+
+<script>
+  import { createClient } from '@supabase/supabase-js';
+
+  const section = document.getElementById('comments-section');
+  const form = document.getElementById('comment-form') as HTMLFormElement | null;
+  const listEl = document.getElementById('comments-list');
+  const statusEl = document.getElementById('comment-status');
+
+  if (section && form && listEl && statusEl) {
+    const slug = section.dataset.slug || window.location.pathname;
+    const supabaseUrl = section.dataset.supabaseUrl || '';
+    const supabaseKey = section.dataset.supabaseKey || '';
+    const supabase = createClient(supabaseUrl, supabaseKey);
+
+    const renderComments = (
+      comments: Array<{ author_name: string; content: string; created_at: string }>
+    ) => {
+      listEl.innerHTML = '';
+
+      if (!comments.length) {
+        const empty = document.createElement('li');
+        empty.textContent = 'No comments yet. Be the first to comment!';
+        listEl.appendChild(empty);
+        return;
+      }
+
+      for (const item of comments) {
+        const li = document.createElement('li');
+        li.style.padding = '0.85rem 1rem';
+        li.style.border = '1px solid rgba(128, 128, 128, 0.3)';
+        li.style.borderRadius = '6px';
+
+        const header = document.createElement('div');
+        header.style.fontWeight = '600';
+        header.style.marginBottom = '0.35rem';
+        const dateLabel = new Date(item.created_at).toLocaleDateString();
+        header.textContent = `${item.author_name} · ${dateLabel}`;
+
+        const body = document.createElement('p');
+        body.style.margin = '0';
+        body.style.whiteSpace = 'pre-wrap';
+        body.textContent = item.content;
+
+        li.append(header, body);
+        listEl.appendChild(li);
+      }
+    };
+
+    const loadComments = async () => {
+      const { data, error } = await supabase
+        .from('comments')
+        .select('author_name, content, created_at')
+        .eq('post_slug', slug)
+        .order('created_at', { ascending: true });
+
+      if (error) {
+        listEl.innerHTML = '<li>Could not load comments right now.</li>';
+        return;
+      }
+
+      renderComments(data ?? []);
+    };
+
+    form.addEventListener('submit', async (event) => {
+      event.preventDefault();
+      const formData = new FormData(form);
+
+      // Ignore spam bots that fill the hidden field
+      if (String(formData.get('website') || '').trim() !== '') {
+        statusEl.textContent = 'Comment posted!';
+        form.reset();
+        return;
+      }
+
+      const author_name = String(formData.get('author_name') || '').trim();
+      const content = String(formData.get('content') || '').trim();
+      if (!author_name || !content) return;
+
+      const submitBtn = form.querySelector('button[type="submit"]') as HTMLButtonElement | null;
+      if (submitBtn) submitBtn.disabled = true;
+      statusEl.textContent = 'Posting...';
+
+      const { error } = await supabase.from('comments').insert({
+        post_slug: slug,
+        author_name,
+        content,
+      });
+
+      if (submitBtn) submitBtn.disabled = false;
+
+      if (error) {
+        statusEl.textContent = 'Failed to post comment. Please try again.';
+        return;
+      }
+
+      form.reset();
+      statusEl.textContent = 'Comment posted!';
+      await loadComments();
+    });
+
+    loadComments();
+  }
+</script>
