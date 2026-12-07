@@ -100,7 +100,7 @@ const { slug } = Astro.props;
 </section>
 
 <script>
-  import { createClient } from '@supabase/supabase-js';
+  import { createClient } from 'https://esm.sh/@supabase/supabase-js@2';
 
   const section = document.getElementById('comments-section');
   const form = document.getElementById('comment-form') as HTMLFormElement | null;
@@ -139,8 +139,7 @@ const { slug } = Astro.props;
           'p-4 rounded-xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900/50';
 
         const header = document.createElement('div');
-        header.className =
-          'flex items-center gap-2 text-sm mb-2';
+        header.className = 'flex items-center gap-2 text-sm mb-2';
 
         const author = document.createElement('span');
         author.className = 'font-semibold text-gray-900 dark:text-gray-100';
