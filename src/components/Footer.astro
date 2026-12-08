@@ -1,3 +1,4 @@
+
 ---
 import { SITE } from "../config";
 
@@ -20,14 +21,51 @@ const legalLinks = [
 
 <footer class="border-t border-gray-200 dark:border-gray-800 mt-16">
   <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-10 w-full">
+
     <div class="grid grid-cols-1 sm:grid-cols-3 gap-8 mb-10">
 
       <!-- Brand -->
       <div>
-        <a href="/" class="font-bold text-lg text-accent-500">{SITE.name}</a>
+        <a href="/" class="font-bold text-lg text-accent-500">
+          {SITE.name}
+        </a>
+
         <p class="text-sm text-gray-500 dark:text-gray-400 mt-2 leading-relaxed">
           {SITE.tagline}
         </p>
+
+        <!-- Founder Profile -->
+        <div class="mt-6">
+          <h3 class="text-sm font-semibold text-gray-900 dark:text-gray-100 mb-3">
+            About the Founder
+          </h3>
+
+          <div class="flex items-center gap-3 mb-3">
+            <img
+              src="/assets/posts/mr-omotola.jpg"
+              alt="Mr Omotola, founder of Homoplay"
+              width="56"
+              height="56"
+              loading="lazy"
+              class="w-14 h-14 rounded-full object-cover border border-gray-200 dark:border-gray-700"
+            />
+
+            <div>
+              <p class="text-sm font-semibold text-gray-900 dark:text-gray-100">
+                Mr Omotola
+              </p>
+              <p class="text-xs text-gray-500 dark:text-gray-400">
+                Founder of Homoplay
+              </p>
+            </div>
+          </div>
+
+          <p class="text-sm text-gray-500 dark:text-gray-400 leading-relaxed">
+            Mr Omotola is the founder of Homoplay, a gaming blog dedicated to sharing gaming news, guides, reviews, tips and recommendations. He covers mobile games, eFootball updates and gaming strategies to help gamers stay informed, improve their skills and enjoy better gaming experiences.
+          </p>
+        </div>
+
+        <!-- Social Links -->
         <div class="flex items-center gap-4 mt-4">
           {SITE.socials.twitter && (
             <a
@@ -39,6 +77,7 @@ const legalLinks = [
               Twitter
             </a>
           )}
+
           {SITE.socials.github && (
             <a
               href={SITE.socials.github}
@@ -57,6 +96,7 @@ const legalLinks = [
         <h3 class="text-sm font-semibold text-gray-900 dark:text-gray-100 mb-4">
           Quick Links
         </h3>
+
         <ul class="space-y-2">
           {quickLinks.map(link => (
             <li>
@@ -76,6 +116,7 @@ const legalLinks = [
         <h3 class="text-sm font-semibold text-gray-900 dark:text-gray-100 mb-4">
           Legal
         </h3>
+
         <ul class="space-y-2">
           {legalLinks.map(link => (
             <li>
@@ -92,12 +133,22 @@ const legalLinks = [
 
     </div>
 
-    <!-- Bottom bar -->
+    <!-- Bottom Bar -->
     <div class="pt-6 border-t border-gray-100 dark:border-gray-800 text-center text-xs text-gray-400">
-      © {currentYear} {SITE.name}. Built with
-      <a href="https://astro.build" target="_blank" class="hover:text-accent-500 transition-colors">Astro</a>
+      © {currentYear} {SITE.name}. All rights reserved. Built with
+      <a
+        href="https://astro.build"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="hover:text-accent-500 transition-colors"
+      >Astro</a>
       &
-      <a href="https://tailwindcss.com" target="_blank" class="hover:text-accent-500 transition-colors">Tailwind CSS</a>.
+      <a
+        href="https://tailwindcss.com"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="hover:text-accent-500 transition-colors"
+      >Tailwind CSS</a>.
     </div>
 
   </div>
