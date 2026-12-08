@@ -13,8 +13,6 @@ export const SITE = {
     { label: "Free Fire", href: "/tags/freefire/" },
     { label: "PUBG Mobile", href: "/tags/pubgmobile/" },
     { label: "eFootball", href: "/tags/efootball/" },
-    { label: "Android Games", href: "/tags/android-games/" },
-    { label: "Guides", href: "/tags/guides/" },
     { label: "Reviews", href: "/tags/reviews/" },
   ],
 
