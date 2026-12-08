@@ -19,7 +19,7 @@ export const SITE = {
   socials: {
     facebook: "https://www.facebook.com/share/19MeaXQUHF/",
     github: "https://github.com/blessingomotola57-ai/",
-    whatsapp: "",
+    whatsapp: "https://whatsapp.com/channel/0029Vb9ILtsCxoB1EEDg4H1c",
     instagram: "",
   },
 
