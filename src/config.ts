@@ -1,3 +1,4 @@
+
 export const SITE = {
   name: "Homoplay",
   url: "https://homoplay.blog/",
@@ -5,15 +6,20 @@ export const SITE = {
   author: "Mr Omotola",
   email: "blessingomotola57@gmail.com",
 
+  // Main gaming navigation
   nav: [
     { label: "Home", href: "/" },
-    { label: "Blog", href: "/blog/" },
-    { label: "Tags", href: "/tags/" },
-    { label: "About", href: "/about/" },
+    { label: "CODM", href: "/tags/codm/" },
+    { label: "Free Fire", href: "/tags/freefire/" },
+    { label: "PUBG Mobile", href: "/tags/pubgmobile/" },
+    { label: "eFootball", href: "/tags/efootball/" },
+    { label: "Android Games", href: "/tags/android-games/" },
+    { label: "Guides", href: "/tags/guides/" },
+    { label: "Reviews", href: "/tags/reviews/" },
   ],
 
   socials: {
-    facebook : "https://www.facebook.com/share/19MeaXQUHF/",
+    facebook: "https://www.facebook.com/share/19MeaXQUHF/",
     github: "https://github.com/blessingomotola57-ai/",
     whatsapp: "",
     instagram: "",
