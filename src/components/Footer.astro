@@ -19,62 +19,76 @@ const legalLinks = [
 ];
 ---
 
-<footer class="border-t border-gray-200 dark:border-gray-800 mt-16">
-  <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-10 w-full">
+<footer class="mt-20 bg-gray-50 dark:bg-[#080d18] border-t border-gray-200 dark:border-gray-800">
 
-    <div class="grid grid-cols-1 sm:grid-cols-3 gap-8 mb-10">
+  <div class="max-w-6xl mx-auto px-5 sm:px-8 lg:px-10 py-14">
 
-      <!-- Brand -->
-      <div>
-        <a href="/" class="font-bold text-lg text-accent-500">
-          {SITE.name}
-        </a>
+    <!-- Centered Brand -->
+    <div class="text-center mb-14">
 
-        <p class="text-sm text-gray-500 dark:text-gray-400 mt-2 leading-relaxed">
-          {SITE.tagline}
-        </p>
+      <a
+        href="/"
+        class="inline-block text-2xl sm:text-3xl font-extrabold tracking-tight text-gray-900 dark:text-white hover:text-accent-500 transition-colors"
+      >
+        {SITE.name}
+        <span class="text-accent-500">.</span>
+      </a>
 
-        <!-- Founder Profile -->
-        <div class="mt-6">
-          <h3 class="text-sm font-semibold text-gray-900 dark:text-gray-100 mb-3">
-            About the Founder
-          </h3>
+      <p class="text-sm text-gray-500 dark:text-gray-400 mt-3 max-w-md mx-auto leading-relaxed">
+        {SITE.tagline}
+      </p>
 
-          <div class="flex items-center gap-3 mb-3">
-            <img
-              src="/assets/posts/mr-omotola.jpg"
-              alt="Mr Omotola, founder of Homoplay"
-              width="56"
-              height="56"
-              loading="lazy"
-              class="w-14 h-14 rounded-full object-cover border border-gray-200 dark:border-gray-700"
-            />
+      <div class="w-12 h-1 bg-accent-500 rounded-full mx-auto mt-6"></div>
 
-            <div>
-              <p class="text-sm font-semibold text-gray-900 dark:text-gray-100">
-                Mr Omotola
-              </p>
-              <p class="text-xs text-gray-500 dark:text-gray-400">
-                Founder of Homoplay
-              </p>
-            </div>
+    </div>
+
+    <!-- Footer Content -->
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-12 md:gap-10 mb-14">
+
+      <!-- Founder Profile -->
+      <div class="md:col-span-1">
+
+        <h3 class="text-xs font-bold uppercase tracking-widest text-gray-400 dark:text-gray-500 mb-5">
+          About the Founder
+        </h3>
+
+        <div class="flex items-center gap-3 mb-4">
+
+          <img
+            src="/assets/posts/mr-omotola.jpg"
+            alt="Mr Omotola, founder of Homoplay"
+            width="60"
+            height="60"
+            loading="lazy"
+            class="w-14 h-14 rounded-full object-cover border-2 border-gray-200 dark:border-gray-700"
+          />
+
+          <div>
+            <p class="text-sm font-bold text-gray-900 dark:text-white">
+              Mr Omotola
+            </p>
+            <p class="text-xs text-accent-500 mt-1">
+              Founder of Homoplay
+            </p>
           </div>
 
-          <p class="text-sm text-gray-500 dark:text-gray-400 leading-relaxed">
-            Mr Omotola is the founder of Homoplay, a gaming blog dedicated to sharing gaming news, guides, reviews, tips and recommendations. He covers mobile games, eFootball updates and gaming strategies to help gamers stay informed, improve their skills and enjoy better gaming experiences.
-          </p>
         </div>
 
+        <p class="text-sm text-gray-500 dark:text-gray-400 leading-7">
+          Mr Omotola is the founder of Homoplay, a gaming blog dedicated to sharing gaming news, guides, reviews, tips and recommendations. He covers mobile games, eFootball updates and gaming strategies to help gamers stay informed, improve their skills and enjoy better gaming experiences.
+        </p>
+
         <!-- Social Links -->
-        <div class="flex items-center gap-4 mt-4">
+        <div class="flex items-center gap-5 mt-5">
+
           {SITE.socials.twitter && (
             <a
               href={SITE.socials.twitter}
               target="_blank"
               rel="noopener noreferrer"
-              class="text-sm text-gray-500 dark:text-gray-400 hover:text-accent-500 transition-colors"
+              class="text-xs font-medium text-gray-500 dark:text-gray-400 hover:text-accent-500 transition-colors"
             >
-              Twitter
+              Twitter / X
             </a>
           )}
 
@@ -83,72 +97,95 @@ const legalLinks = [
               href={SITE.socials.github}
               target="_blank"
               rel="noopener noreferrer"
-              class="text-sm text-gray-500 dark:text-gray-400 hover:text-accent-500 transition-colors"
+              class="text-xs font-medium text-gray-500 dark:text-gray-400 hover:text-accent-500 transition-colors"
             >
               GitHub
             </a>
           )}
+
         </div>
+
       </div>
 
-      <!-- Quick Links -->
-      <div>
-        <h3 class="text-sm font-semibold text-gray-900 dark:text-gray-100 mb-4">
-          Quick Links
-        </h3>
+      <!-- Navigation -->
+      <div class="md:col-span-2 grid grid-cols-2 gap-6 sm:gap-12">
 
-        <ul class="space-y-2">
-          {quickLinks.map(link => (
-            <li>
-              <a
-                href={link.href}
-                class="text-sm text-gray-500 dark:text-gray-400 hover:text-accent-500 transition-colors"
-              >
-                {link.label}
-              </a>
-            </li>
-          ))}
-        </ul>
-      </div>
+        <!-- Quick Links -->
+        <div>
 
-      <!-- Legal -->
-      <div>
-        <h3 class="text-sm font-semibold text-gray-900 dark:text-gray-100 mb-4">
-          Legal
-        </h3>
+          <h3 class="text-xs font-bold uppercase tracking-widest text-gray-400 dark:text-gray-500 mb-6">
+            Quick Links
+          </h3>
 
-        <ul class="space-y-2">
-          {legalLinks.map(link => (
-            <li>
-              <a
-                href={link.href}
-                class="text-sm text-gray-500 dark:text-gray-400 hover:text-accent-500 transition-colors"
-              >
-                {link.label}
-              </a>
-            </li>
-          ))}
-        </ul>
+          <ul class="space-y-4">
+            {quickLinks.map(link => (
+              <li>
+                <a
+                  href={link.href}
+                  class="text-sm text-gray-600 dark:text-gray-400 hover:text-accent-500 dark:hover:text-accent-400 transition-colors"
+                >
+                  {link.label}
+                </a>
+              </li>
+            ))}
+          </ul>
+
+        </div>
+
+        <!-- Legal -->
+        <div>
+
+          <h3 class="text-xs font-bold uppercase tracking-widest text-gray-400 dark:text-gray-500 mb-6">
+            Legal
+          </h3>
+
+          <ul class="space-y-4">
+            {legalLinks.map(link => (
+              <li>
+                <a
+                  href={link.href}
+                  class="text-sm text-gray-600 dark:text-gray-400 hover:text-accent-500 dark:hover:text-accent-400 transition-colors"
+                >
+                  {link.label}
+                </a>
+              </li>
+            ))}
+          </ul>
+
+        </div>
+
       </div>
 
     </div>
 
     <!-- Bottom Bar -->
-    <div class="pt-6 border-t border-gray-100 dark:border-gray-800 text-center text-xs text-gray-400">
-      © {currentYear} {SITE.name}. All rights reserved. Built with
-      <a
-        href="https://astro.build"
-        target="_blank"
-        rel="noopener noreferrer"
-        class="hover:text-accent-500 transition-colors"
-      >Astro</a>
-      &
-      <a
-        href="https://tailwindcss.com"
-        target="_blank"
-        rel="noopener noreferrer"
-        class="hover:text-accent-500 transition-colors"
-      >Tailwind CSS</a>.
+    <div class="border-t border-gray-200 dark:border-gray-800 pt-7">
+
+      <div class="flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
+
+        <p class="text-xs text-gray-500 dark:text-gray-500">
+          © {currentYear} {SITE.name}. All rights reserved.
+        </p>
+
+        <p class="text-xs text-gray-500 dark:text-gray-500">
+          Built with
+          <a
+            href="https://astro.build"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="text-gray-700 dark:text-gray-300 hover:text-accent-500 transition-colors"
+          >Astro</a>
+          and
+          <a
+            href="https://tailwindcss.com"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="text-gray-700 dark:text-gray-300 hover:text-accent-500 transition-colors"
+          >Tailwind CSS</a>.
+        </p>
+
+      </div>
+
     </div>
 
   </div>
