@@ -7,6 +7,7 @@ const currentYear = new Date().getFullYear();
 const quickLinks = [
   { label: "Home", href: "/" },
   { label: "Blog", href: "/blog/" },
+  { label: "Tags", href: "/tags/" },
   { label: "About", href: "/about/" },
   { label: "Contact", href: "/contact/" },
   { label: "RSS Feed", href: "/rss.xml" },
@@ -28,14 +29,13 @@ const legalLinks = [
 
       <a
         href="/"
-        class="inline-block text-2xl sm:text-3xl font-extrabold tracking-tight text-gray-900 dark:text-white hover:text-accent-500 transition-colors"
+        class="inline-block text-3xl sm:text-4xl font-extrabold tracking-tight text-gray-900 dark:text-white hover:text-accent-500 transition-colors"
       >
-        {SITE.name}
-        <span class="text-accent-500">.</span>
+        {SITE.name}<span class="text-accent-500">.</span>
       </a>
 
-      <p class="text-sm text-gray-500 dark:text-gray-400 mt-3 max-w-md mx-auto leading-relaxed">
-        {SITE.tagline}
+      <p class="text-sm text-gray-500 dark:text-gray-400 mt-4 max-w-md mx-auto leading-relaxed">
+        {SITE.description}
       </p>
 
       <div class="w-12 h-1 bg-accent-500 rounded-full mx-auto mt-6"></div>
@@ -46,7 +46,7 @@ const legalLinks = [
     <div class="grid grid-cols-1 md:grid-cols-3 gap-12 md:gap-10 mb-14">
 
       <!-- Founder Profile -->
-      <div class="md:col-span-1">
+      <div>
 
         <h3 class="text-xs font-bold uppercase tracking-widest text-gray-400 dark:text-gray-500 mb-5">
           About the Founder
@@ -75,20 +75,24 @@ const legalLinks = [
         </div>
 
         <p class="text-sm text-gray-500 dark:text-gray-400 leading-7">
-          Mr Omotola is the founder of Homoplay, a gaming blog dedicated to sharing gaming news, guides, reviews, tips and recommendations. He covers mobile games, eFootball updates and gaming strategies to help gamers stay informed, improve their skills and enjoy better gaming experiences.
+          Mr Omotola is the founder of Homoplay, an independent gaming
+          publication dedicated to gaming news, guides, reviews, tips
+          and recommendations. He covers mobile games, eFootball updates
+          and gaming strategies to help gamers stay informed, improve
+          their skills and enjoy better gaming experiences.
         </p>
 
         <!-- Social Links -->
         <div class="flex items-center gap-5 mt-5">
 
-          {SITE.socials.twitter && (
+          {SITE.socials.facebook && (
             <a
-              href={SITE.socials.twitter}
+              href={SITE.socials.facebook}
               target="_blank"
               rel="noopener noreferrer"
               class="text-xs font-medium text-gray-500 dark:text-gray-400 hover:text-accent-500 transition-colors"
             >
-              Twitter / X
+              Facebook
             </a>
           )}
 
