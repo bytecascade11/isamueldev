@@ -3,99 +3,124 @@
 import { SITE } from "../config";
 ---
 
-<div
-  id="whatsapp-popup"
-  class="fixed inset-0 z-[99999] hidden items-center justify-center bg-black/80 p-3 sm:p-6"
-  aria-hidden="true"
->
-  <div class="relative w-full max-w-2xl">
+<div id="whatsapp-float" class="hidden">
+  <button
+    id="whatsapp-close"
+    aria-label="Close WhatsApp banner"
+    type="button"
+  >
+    &times;
+  </button>
 
-    <button
-      id="whatsapp-popup-close"
-      type="button"
-      aria-label="Close popup"
-      class="absolute -right-2 -top-2 z-20 flex h-10 w-10 items-center justify-center rounded-full bg-white text-2xl font-bold text-gray-900 shadow-lg"
-    >
-      &times;
-    </button>
+  <div class="flex items-center gap-3">
+    <img
+      src="/assets/posts/whatsapp-channel-banner.png"
+      alt="Homoplay gaming community"
+      class="w-16 h-16 rounded-lg object-cover"
+      loading="lazy"
+    />
 
-    <a
-      href={SITE.socials.whatsapp}
-      target="_blank"
-      rel="noopener noreferrer"
-      class="block overflow-hidden rounded-xl shadow-2xl"
-    >
-      <img
-        src="/assets/posts/whatsapp-channel-banner.png"
-        alt="Join the Homoplay WhatsApp Channel for CODM, eFootball, gaming news and updates"
-        class="block w-full h-auto max-h-[80vh] object-contain"
-        loading="eager"
-      />
-    </a>
+    <div class="flex-1 min-w-0">
+      <p class="font-bold text-sm text-white">
+        Join Homoplay!
+      </p>
+      <p class="text-xs text-gray-300 mt-1">
+        CODM • eFootball • Gaming News
+      </p>
 
-    <p class="mt-3 text-center text-xs text-white">
-      Join the Homoplay WhatsApp gaming community.
-    </p>
-
+      <a
+        href={SITE.socials.whatsapp}
+        target="_blank"
+        rel="noopener noreferrer"
+        class="inline-block mt-2 bg-green-500 hover:bg-green-600 text-white text-xs font-bold px-4 py-2 rounded-full"
+      >
+        Join WhatsApp →
+      </a>
+    </div>
   </div>
 </div>
 
+<style>
+  #whatsapp-float {
+    position: fixed;
+    z-index: 9998;
+    right: 20px;
+    bottom: 20px;
+    width: min(340px, calc(100vw - 28px));
+    padding: 14px;
+    background: #101827;
+    border: 1px solid #263449;
+    border-radius: 14px;
+    box-shadow: 0 10px 35px rgba(0,0,0,.35);
+    animation: slideUp .4s ease;
+  }
+
+  #whatsapp-close {
+    position: absolute;
+    top: -10px;
+    right: -8px;
+    width: 27px;
+    height: 27px;
+    border-radius: 50%;
+    background: white;
+    color: #111827;
+    font-size: 20px;
+    line-height: 1;
+    cursor: pointer;
+  }
+
+  @keyframes slideUp {
+    from {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @media (max-width: 640px) {
+    #whatsapp-float {
+      right: 14px;
+      bottom: 14px;
+      left: 14px;
+      width: auto;
+    }
+  }
+</style>
+
 <script>
-  const popup = document.querySelector("#whatsapp-popup");
-  const closeButton = document.querySelector("#whatsapp-popup-close");
+  const banner = document.querySelector("#whatsapp-float");
+  const close = document.querySelector("#whatsapp-close");
 
-  if (popup && closeButton) {
-    const showPopup = () => {
-      popup.classList.remove("hidden");
-      popup.classList.add("flex");
-      popup.setAttribute("aria-hidden", "false");
-      document.body.style.overflow = "hidden";
-    };
+  if (banner && close) {
+    const date = new Intl.DateTimeFormat("en-CA", {
+      timeZone: "Africa/Lagos"
+    }).format(new Date());
 
-    const hidePopup = () => {
-      popup.classList.add("hidden");
-      popup.classList.remove("flex");
-      popup.setAttribute("aria-hidden", "true");
-      document.body.style.overflow = "";
-    };
-
-    const getNigeriaDate = () => {
-      return new Intl.DateTimeFormat("en-CA", {
-        timeZone: "Africa/Lagos",
-        year: "numeric",
-        month: "2-digit",
-        day: "2-digit",
-      }).format(new Date());
-    };
+    const key = `homoplay-wa-${date}`;
+    const pageKey = `${key}-${location.pathname}`;
 
     try {
-      const today = getNigeriaDate();
-      const storageKey = "homoplay-whatsapp-visits-" + today;
-
-      const saved = JSON.parse(
-        localStorage.getItem(storageKey) || "[]"
+      const pages = JSON.parse(
+        localStorage.getItem(key) || "[]"
       );
 
-      const currentPage = window.location.pathname;
+      if (!pages.includes(location.pathname) && pages.length < 3) {
+        pages.push(location.pathname);
+        localStorage.setItem(key, JSON.stringify(pages));
 
-      if (!saved.includes(currentPage) && saved.length < 3) {
-        saved.push(currentPage);
-        localStorage.setItem(storageKey, JSON.stringify(saved));
-
-        window.setTimeout(showPopup, 3000);
+        setTimeout(() => {
+          banner.classList.remove("hidden");
+        }, 2000);
       }
-    } catch (error) {
-      console.warn("WhatsApp popup storage unavailable:", error);
+    } catch {
+      banner.classList.remove("hidden");
     }
 
-    closeButton.addEventListener("click", hidePopup);
-
-    popup.addEventListener("click", (event) => {
-      if (event.target === popup) hidePopup();
-    });
-
-    document.addEventListener("keydown", (event) => {
-      if (event.key === "Escape") hidePopup();
+    close.addEventListener("click", () => {
+      banner.classList.add("hidden");
     });
   }
 </script>
