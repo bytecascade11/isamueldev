@@ -4,7 +4,7 @@ slug: "best-second-striker-ss-build-efootball-2026"
 description: "How to build a second striker in eFootball 2026: progression categories, 34-point examples, playing styles, skills and player-by-player builds."
 author: "Mr Omotola"
 date: 2026-12-09T10:45:00Z
-cover: /assets/posts/best-second-striker-ss-build-efootball-2026-cover.jpg"
+cover: "/assets/posts/best-second-striker-ss-build-efootball-2026-cover.jpg"
 alt: "Second striker receiving a pass between the lines in eFootball 2026"
 tags: ["efootball"]
 ---
