@@ -4,10 +4,12 @@ slug: "best-second-striker-ss-build-efootball-2026"
 description: "How to build a second striker in eFootball 2026: progression categories, 34-point examples, playing styles, skills and player-by-player builds."
 author: "Mr Omotola"
 date: 2026-12-09T10:45:00Z
-cover: "https://www.homoplay.blog/assets/posts/best-second-striker-ss-build-efootball-2026-cover.jpg"
+cover: /assets/posts/best-second-striker-ss-build-efootball-2026-cover.jpg"
 alt: "Second striker receiving a pass between the lines in eFootball 2026"
-tags: ["efootball 2026", "second striker build",]
+tags: ["efootball"]
 ---
+
+## Preface 
 
 Most second striker builds fail for one plain reason. Players treat the SS like a weaker centre forward, dump every point into Shooting, and watch him vanish for 60 minutes because he cannot hold the ball with a defender on his back.
 
@@ -21,7 +23,7 @@ Progression points do not go into single stats. eFootball groups attributes into
 
 Konami lets you reset player progression at any time. Our guide on [how to train players in eFootball](https://www.homoplay.blog/blog/how-to-train-players-efootball/) covers the full mechanics, including Auto and Manual Development.
 
-![eFootball Player Progression menu showing available progression points](https://www.homoplay.blog/assets/posts/efootball-progression-menu.jpg)
+![eFootball Player Progression menu showing available progression points]/assets/posts/efootball-progression-menu.jpg)
 
 ## Which categories matter for an SS
 
@@ -109,7 +111,7 @@ Descriptions follow Operation Sports' eFootball 2026 guide. Konami changed some 
 
 An SS needs space between the opposition midfield and back line. Our [best eFootball 2026 formations and tactics](https://www.homoplay.blog/blog/best-efootball-2026-formations-and-tactics/) guide covers shapes built around a central connector, such as the 4-2-1-3. For his strike partner, compare the [top 10 best CFs in eFootball 2026](https://www.homoplay.blog/blog/top-10-best-cf-efoothball-2026/) and our [best strikers breakdown](https://www.homoplay.blog/blog/best-strikers-efootball-2026/), and pair him with a forward who either pins defenders or finishes cleanly.
 
-![eFootball 2026 Game Plan screen showing the 4-2-1-3 formation](https://www.homoplay.blog/assets/posts/efootball-2026-formation-screen.jpg)
+![eFootball 2026 Game Plan screen showing the 4-2-1-3 formation](/assets/posts/efootball-2026-formation-screen.jpg)
 
 ## Mistakes that waste points
 
