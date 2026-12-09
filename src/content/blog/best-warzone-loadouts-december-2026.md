@@ -3,7 +3,7 @@ title: "Best Warzone Loadouts December 2026: Top Guns, Builds and Pairings"
 description: "The best Warzone loadout for December 2026: Axion, CSG-35, PPSh-41 and KG-7 Vulcan builds, how the 2 December patch reshaped the meta, plus tables and an FAQ."
 author: "Mr Omotola"
 date: 2026-12-09T16:15:00Z
-cover: "/assets/post/best-warzone-loadouts-cover.jpg"
+cover: "/assets/posts/best-warzone-loadouts-cover.jpg"
 alt: "Warzone operator aiming the Axion assault rifle from a rooftop"
 tags: [ "codm"]
 ---
