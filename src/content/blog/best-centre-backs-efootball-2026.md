@@ -4,7 +4,7 @@ description: "Discover the best eFootball 2026 centre-backs, with player ranking
 author: Mr Omotola
 slug: "best-centre-backs-efootball-2026"
 date: 2026-12-12T21:02:00Z
-cover: "/assets/posts/top-10-best-centre-backs-efootball-2026.webp"
+cover: "/assets/posts/top-10-best-centre-backs-efootball-2026.jpg"
 alt: "eFootball"
 ---
 
@@ -123,7 +123,7 @@ These two are not opposites. Attacking and defensive Playing Styles are separate
 
 Preview the final numbers before confirming, as boosters and managers change them.
 
-![Centre-back progression build](/assets/posts/best-cb-progression-build-efootball-2026.webp)
+![Centre-back progression build](/assets/posts/best-cb-progression-build-efootball-2026.jpg)
 
 ## Best Defensive Skills for CBs
 
@@ -218,7 +218,7 @@ The label alone does not make a defender better. A recent Show Time Van Dijk, fo
 - Sliding when staying on your feet would delay the attack.
 - Trusting auto-allocation without checking the result.
 
-![Good centre-back positioning](/assets/posts/best-centre-back-positioning-efootball.webp)
+![Good centre-back positioning](/assets/posts/best-centre-back-positioning-efootball.jpg)
 
 ## FAQ
 
