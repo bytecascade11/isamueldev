@@ -5,7 +5,7 @@ slug: cod-mobile-season-11-update
 author: Mr Omotola
 date: 2026-12-18T08:22:00Z
 category: "COD Mobile Guides"
-tags:-codm-season-11
+tags:codm
 cover: /assets/posts/cod-mobile-season-11-cover.jpg
 alt: "COD Mobile Season 11 Winter Wasteland Fallout Power Armor in Verdansk"
 ---
