@@ -3,9 +3,8 @@ title: "COD Mobile Season 11 Update: Fallout, Power Armor & New Features"
 description: "Discover COD Mobile Season 11 Winter Wasteland: Fallout Power Armor, Bounty Cashout, free LM-S and Shock Stick rewards, weapon buffs, nerfs and event dates."
 slug: cod-mobile-season-11-update
 author: Mr Omotola
-date: 2026-12-18T08:22:00Z
-category: "COD Mobile Guides"
-tags:codm
+date: 2026-12-18T08:39:00Z
+tags:[“codm”]
 cover: /assets/posts/cod-mobile-season-11-cover.jpg
 alt: "COD Mobile Season 11 Winter Wasteland Fallout Power Armor in Verdansk"
 ---
